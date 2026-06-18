@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 01 - To-Do List App</title>
+<link rel="stylesheet" href="style9.css">
+</head>
+
+<body>
+
+<header>
+    <img src="c:\Users\HP\Desktop\شعار الجامعة.jpg" alt="University Logo">
+
+    <div>
+        <h1>Task 01 - To-Do List App</h1>
+        <p>Week 09 — DOM Manipulation & Events</p>
+    </div>
+</header>
+
+
+<main>
+
+<h2>My To-Do List</h2>
+
+<p class="subtitle">
+Stay organized and productive
+</p>
+
+
+<div class="input-area">
+
+<input id="taskInput" 
+placeholder="What needs to be done?">
+
+<button id="addBtn">
+Add
+</button>
+
+</div>
+
+
+<div class="filters">
+
+<button class="active" onclick="filterTasks('all')">
+All
+</button>
+
+<button onclick="filterTasks('active')">
+Active
+</button>
+
+<button onclick="filterTasks('completed')">
+Completed
+</button>
+
+<button class="clear" onclick="clearCompleted()">
+Clear Completed
+</button>
+
+</div>
+
+
+<div id="empty">
+
+<div class="check">
+☑
+</div>
+
+<p>No tasks yet. Add one above!</p>
+
+</div>
+
+
+<ul id="taskList"></ul>
+
+
+<p class="count">
+<span id="count">0</span>
+tasks remaining
+</p>
+
+
+</main>
+
+
+<footer>
+Al-Aqsa University — Web Development 1
+</footer>
+
+
+<script src="script9.js"></script>
+
+</body>
+</html>
